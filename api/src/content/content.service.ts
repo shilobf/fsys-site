@@ -21,6 +21,12 @@ const MIGRATIONS: { id: string; apply: (c: SiteContent) => void }[] = [
       if (c.hero.image === '/images/hero-harness.webp') c.hero.image = '/images/hero-harness-render.webp';
     },
   },
+  {
+    id: '2026-12-logo-no-slogan',
+    apply: (c) => {
+      if (c.company.logo === '/images/logo.png') c.company.logo = '/images/logo-fsys.png';
+    },
+  },
 ];
 
 @Injectable()

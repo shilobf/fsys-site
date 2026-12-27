@@ -49,7 +49,7 @@ export const DEFAULT_CONTENT: SiteContent = {
   company: {
     name: 'אפסיס הנדסה ואינטגרציה בע״מ',
     shortName: 'F-SYS',
-    logo: '/images/logo.png',
+    logo: '/images/logo-fsys.png',
   },
   hero: {
     eyebrow: '',

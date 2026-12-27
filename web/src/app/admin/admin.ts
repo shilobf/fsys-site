@@ -12,7 +12,7 @@ import { MessagesView } from './messages-view';
     @if (!api.loggedIn()) {
       <main class="grid min-h-screen place-items-center bg-ink p-4">
         <form (ngSubmit)="login()" class="w-full max-w-sm border border-line bg-panel p-8">
-          <img src="/images/logo.png" alt="F-SYS" class="mb-8 h-12 brightness-0 invert" />
+          <img src="/images/logo-fsys.png" alt="F-SYS" class="mb-8 h-12 brightness-0 invert" />
           <h1 class="text-2xl font-bold">כניסת מנהל</h1>
           <p class="mt-1 text-sm text-muted">עריכת תוכן האתר</p>
           <label for="pw" class="mt-8 mb-1.5 block text-sm text-white/80">סיסמה</label>
@@ -30,7 +30,7 @@ import { MessagesView } from './messages-view';
       <div class="flex min-h-screen flex-col bg-ink">
         <header class="sticky top-0 z-40 border-b border-line bg-panel/95 backdrop-blur">
           <div class="flex h-16 items-center gap-4 px-4 md:px-6">
-            <img src="/images/logo.png" alt="F-SYS" class="h-9 brightness-0 invert" />
+            <img src="/images/logo-fsys.png" alt="F-SYS" class="h-9 brightness-0 invert" />
             <span class="hidden text-sm text-muted sm:inline">ניהול תוכן</span>
             <nav class="ms-4 flex gap-1" aria-label="ניהול">
               <button type="button" class="adm-tab" [class.is-active]="view() === 'content'" (click)="view.set('content')">תוכן</button>
