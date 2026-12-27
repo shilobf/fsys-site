@@ -15,6 +15,12 @@ const MIGRATIONS: { id: string; apply: (c: SiteContent) => void }[] = [
       if (!videos.includes('/videos/harness-assembly.mp4')) videos.unshift('/videos/harness-assembly.mp4');
     },
   },
+  {
+    id: '2026-12-hero-harness-render',
+    apply: (c) => {
+      if (c.hero.image === '/images/hero-harness.webp') c.hero.image = '/images/hero-harness-render.webp';
+    },
+  },
 ];
 
 @Injectable()

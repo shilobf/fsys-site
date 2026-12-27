@@ -59,7 +59,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       'פיתוח, תכנון וייצור של תשתיות חשמל, אנרגיה ובקרה',
       'פתרונות אינטגרטיביים לעולם הבטחוני ולכלי רכב משימתיים',
     ],
-    image: '/images/hero-harness.webp',
+    image: '/images/hero-harness-render.webp',
     videos: ['/videos/harness-assembly.mp4', '/videos/hero-1.mp4', '/videos/hero-2.mp4', '/videos/hero-3.mp4'],
     ctaPrimary: 'תחומי הפעילות',
     ctaSecondary: 'צרו קשר',
